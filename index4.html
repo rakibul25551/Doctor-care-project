@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="shortcut icon"
+      href="./images/fav-icon.png"
+      type="image/x-icon"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DoctorCare | HTML, Tailwind CSS, JavaScript Landing Page</title>
+    <!-- tailwind css link -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#00856F",
+              "green-light": "#DCE9E2",
+              "green-light-02": "#F7F9F9",
+              "brand-beige": "#FFFAF1",
+              "brand-green-hover": "#00453A",
+              "secondary": "#495057",
+            },
+            fontFamily: {
+              primary: ["DM Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <!-- remix icon -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-green-light-02 overflow-x-hidden font-primary">
+    
+    <!-- services section-->
+    <section class="md:py-20 py-12">
+      <div class="max-w-screen-lg container max-auto p-4 text-center ">
+        <div class="service-content"> 
+          <p class="text-primary text-lg mt-4 mb-12"> SERVIÇOS</p>
+          <h2 class="text-3xl md:text-5xl md:leading-snug font-bold sm:w-1/2 mx-auto mb-12"> Como podemos ajudá-lo a se sentir melhor?</h2>
+        </div>
+
+        <!--card item -->
+        <div id="service-container"  class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3
+        gap-8 mb-12 text-center service-content">
+         <!--cards will come-->
+        </div>
+          
+      </div>
+
+    </section>
+
+
+
+    <!-- js script tags -->
+
+    <script src="./js/services3.js"></script>
+  </body>
+</html>
